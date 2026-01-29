@@ -288,7 +288,7 @@
 </select>
 <label>
     <input type="checkbox" id="combo" onchange="calcTotal()">
-    🍿 Combo bắp + nước 
+     Combo bắp + nước 
 </label>
 <br></br>
 <p>
@@ -298,7 +298,7 @@
 
 
 
-<div class="header">🎬 MovieFlix</div>
+<div class="header"> MovieFlix</div>
 
 <!-- Banner quảng cáo phim -->
 <div class="banner">
